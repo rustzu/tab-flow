@@ -350,10 +350,9 @@ const HTML_INDEX = `<!DOCTYPE html>
           const timeString = now.toLocaleTimeString('en-US', { hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
 
           return html\`
-              <div class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 mt-2 px-2">
+              <motion.div class="flex flex-col items-center justify-center text-center mt-2 px-2">
                   <span class="text-3xl md:text-5xl font-extrabold text-slate-800 tracking-tight">\${timeString}</span>
-                  <span class="text-slate-300 text-2xl font-light select-none" aria-hidden="true">·</span>
-                  <span class="text-sm md:text-base font-medium text-slate-500">\${dateString}</span>
+                  <span class="mt-1 text-sm md:text-base font-medium text-slate-500">\${dateString}</span>
               </div>
           \`;
       }
