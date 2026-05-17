@@ -1,0 +1,7 @@
+name = "tab-flow"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "TAB_FLOW_KV"
+id = "77b311cc72d24b06b077de84604a0e94"
